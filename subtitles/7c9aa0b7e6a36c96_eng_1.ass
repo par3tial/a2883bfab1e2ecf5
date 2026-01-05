@@ -1,0 +1,506 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show_Title,Arial,20,&H00CD9612,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,8,0010,0010,0010,1
+Style: Show_Title_Border,Arial,24,&HFFCD9612,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,3,3,0,8,0010,0010,0010,1
+Style: Ep_Title,Times New Roman,18,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,-1,0,0,0,100,100,0,0,1,1,0,3,0010,0040,0050,1
+Style: Next_Ep_Title,Times New Roman,26,&H00250C00,&H000000FF,&H00CAE1E5,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,2,0010,0010,0110,1
+Style: Signs_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_1407_3_Tokyo__Present_D,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0090,1
+Style: sign_4961_43_It_hurts,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0010,0010,0000,1
+Style: sign_5362_56_Pain_Nullificati,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0218,0218,0000,1
+Style: sign_5389_57__Acquired_,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0124,1
+Style: sign_5406_61_Pain,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00140A1A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,4,0060,0522,0000,1
+Style: sign_5406_62_Nullification,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00140A1A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,6,0525,0030,0000,1
+Style: sign_5421_60_Creating_a_body_,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0190,0190,0000,1
+Style: sign_5820_68_Heat_Resistance_,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0080,0400,0155,1
+Style: sign_5820_69_Cold_Resistance,Times New Roman,20,&H00DEDCC4,&H000000FF,&H00400708,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0402,0083,0155,1
+Style: sign_5879_71_Thermal_Fluctuat,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0060,1
+Style: sign_6524_80_Consistency_not_,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00321C1C,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0074,0074,0110,1
+Style: sign_6547_86_Employing_Altern,Arial,20,&H00495962,&H000000FF,&H00B7DFE7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0173,0173,0235,1
+Style: sign_6571_89_Electric_Current,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00241513,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0159,0159,0000,1
+Style: sign_7648_110_Unique_Skill_Pre,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0152,1
+Style: sign_8749_130_Episode_1__The_S,Times New Roman,18,&H00FFFFFF,&H000000FF,&HB4000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,3,0268,0040,0050,1
+Style: sign_10188_148_Rock,Times New Roman,26,&H00E5F1F0,&H000000FF,&H00160D07,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0329,0245,0180,1
+Style: sign_10805_158_Plant,Times New Roman,24,&H00A8AF72,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0141,0436,0162,1
+Style: sign_10805_159_Intake,Times New Roman,16,&H00ADAB88,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0136,0453,0072,1
+Style: sign_10812_160_Disappear,Times New Roman,18,&H00CCE4E7,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0467,0083,0192,1
+Style: sign_10805_161_Surge,Times New Roman,24,&H0061D077,&H000000FF,&H00A7D648,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0546,0026,0158,1
+Style: sign_12076_176_Manly,Times New Roman,26,&H0004058B,&H000000FF,&H0071B7E4,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0507,0050,0183,1
+Style: sign_12107_177__Self_proclaimed,Times New Roman,22,&H00EBEFFA,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0406,0048,0104,1
+Style: sign_14133_210_Mimicry_Skill,Times New Roman,24,&H00BCDB99,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0100,1
+Style: absorb,Times New Roman,24,&H00BCDB99,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0100,1
+Style: sign_14850_224_Hipokute_Herbs,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0161,0323,0138,1
+Style: sign_14884_226_A_valuable_herb_,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0145,0305,0182,1
+Style: sign_15043_228_Magicules,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0429,0093,0118,1
+Style: sign_15070_232_Magicules_A_spec,Times New Roman,24,&H00BAC1BF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0079,0079,0150,1
+Style: sign_15241_235_Magical_Beings,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0253,0253,0000,1
+Style: sign_15241_236_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0290,0290,0115,1
+Style: sign_15241_237_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0387,0193,0155,1
+Style: sign_15241_238_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0193,0387,0155,1
+Style: sign_15241_241_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0386,0194,0155,1
+Style: sign_15241_240_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0290,0290,0115,1
+Style: sign_15241_239_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0195,0385,0155,1
+Style: sign_15787_250_Affirmative,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0421,0083,0110,1
+Style: sign_16029_256_Potion,Times New Roman,20,&H0092D877,&H000000FF,&H00EFFFE8,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0290,0290,0020,1
+Style: sign_16473_262_Magistone_Ore,Times New Roman,18,&H00E5F1F0,&H000000FF,&H00160D07,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0466,0082,0160,1
+Style: sign_18051_283_____Water_Pressu,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0124,0132,0020,1
+Style: sign_18631_292_Notice_Physical_,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0224,0224,0000,1
+Style: sign_18685_294_Species_Skill_Se,Times New Roman,18,&H00000000,&H000000FF,&H00DEE7EC,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0242,0242,0000,1
+Style: sign_22511_349_Extra_,Times New Roman,28,&H00BAD5D8,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0273,0273,0090,1
+Style: sign_22562_351_Magic_Sense,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00714811,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0010,0010,0000,1
+Style: sign_22696_353_Would_you_like_t,Times New Roman,18,&H00C1D5DA,&H000000FF,&H007B6137,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0164,0164,0136,1
+Style: sign_27703_419_____Absolute_Sev,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,0172,0172,0040,1
+Style: sign_27841_421_Unlimited_Impris,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,0175,0175,0010,1
+Style: sign_28058_425_Summon,Times New Roman,24,&H00FFFFFF,&H000000FF,&H004E2611,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,0426,0109,0147,1
+Style: sign_31457_472___Never_attempt_,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,1,1,1,2,0210,0220,0080,1
+Style: sign_33977_476_Meeting_the_Gobl,Times New Roman,26,&H00000000,&H000000FF,&H00DDE6EB,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,0199,0199,0110,1
+Style: sign_6555_88_Employing_Altern,Arial,20,&H00664C4D,&H000000FF,&H00E9F5F7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0173,0173,0235,1
+Style: sign_8118_119_Sage_will_transf,Times New Roman,24,&H004B4447,&H000000FF,&H00D9E4E5,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0163,0163,0000,1
+Style: sign_18521_288_Pain_Nullificati,Times New Roman,18,&H00000000,&H000000FF,&H00060098,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0243,0243,0000,1
+Style: sign_18533_289_Pain_Nullificati,Times New Roman,18,&H00000000,&H000000FF,&H00DCE8E8,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0243,0243,0000,1
+Style: sign_16480_202_Mimic_Black_Serp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0197,0197,0105,1
+Style: sign_2170_2_The_Ameldo_River,Times New Roman,20,&H00000000,&H000000FF,&H0093D2DC,&H3C000000,-1,0,0,0,100,100,0,0,3,4,2,2,0010,0010,0100,1
+Style: sign_17935_188_Barren_Lands,Georgia,20,&H000C203A,&H000000FF,&H004993AA,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0171,1
+Style: sign_18332_205_Leader_of_the_Fr,Times New Roman,14,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0153,0153,0080,1
+Style: sign_31616_375_Charybdis,Times New Roman,28,&H00FFFFFF,&H000000FF,&H50000000,&H50000000,-1,0,0,0,100,100,0,0,1,1,2,2,0248,0248,0144,1
+Style: sign_20685_232_Sirius,Arial,18,&H00FFFFFF,&H000000FF,&H00351B9E,&H002E339B,-1,0,0,0,100,100,0,0,1,2,1,8,0339,0244,0088,1
+Style: sign_20679_220_Sirius,Arial,20,&H00FFFFFF,&H000000FF,&H006B97A9,&H006696A7,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_20679_221_Altair__A_Record,Times New Roman,20,&H00333939,&H000000FF,&H00FCFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,1
+Style: sign_17319_145_Use_unique_skill,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0179,0179,0150,1
+Style: sign_33781_381_Preview,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H50000000,0,0,0,0,100,100,0,0,1,0,0,8,0045,0505,0065,1
+Style: sign_6095_39_Fire_Awareness,Times New Roman,18,&H00333B39,&H000000FF,&H00F0F7F6,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0256,0256,0018,1
+Style: sign_26561_280_That_Time_I_Got_,Arial,6,&H00C78819,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,9,0116,0353,0136,1
+Style: sign_200_2_Demon_Guy_Crimso(blur2),Times New Roman,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,2,0010,0010,0105,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_30547_367_Answer,Times New Roman,40,&H00000049,&H000000FF,&H00B8CFE0,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0245,0245,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:05.85,0:00:07.98,Italics,Rimuru,0000,0000,0000,,When I participated in Walpurgis,
+Dialogue: 0,0:00:08.27,0:00:11.98,Italics,Rimuru,0000,0000,0000,,I defeated Clayman, was formally \Nrecognized as a Demon Lord,
+Dialogue: 0,0:00:12.42,0:00:15.90,Italics,Rimuru,0000,0000,0000,,and became part of Octagram, \Nthe Eight-Star Demon Lords.
+Dialogue: 0,0:00:25.74,0:00:28.59,Flashback,Leon,0000,0000,0000,,My business here is done. I'm leaving.
+Dialogue: 0,0:00:29.21,0:00:34.12,Italics,Rimuru,0000,0000,0000,,Leon and Valentine left as soon \Nas the conference ended.
+Dialogue: 0,0:00:34.72,0:00:38.72,Italics,Rimuru,0000,0000,0000,,Afterward, Guy put on a dinner party \Nfor those who remained...
+Dialogue: 0,0:00:39.10,0:00:41.72,Main,Mizeri,0000,0000,0000,,This is stewed black-furred tiger.
+Dialogue: 0,0:00:44.48,0:00:45.24,Italics,Rimuru,0000,0000,0000,,This is good!
+Dialogue: 0,0:00:45.24,0:00:48.61,Italics,Rimuru,0000,0000,0000,,The meat falls apart on my tongue, \Nand the sauce coats it...
+Dialogue: 0,0:00:48.61,0:00:49.95,Italics,Rimuru,0000,0000,0000,,Raphael-sensei!
+Dialogue: 0,0:00:49.95,0:00:52.60,Italics_Top,Raphael,0000,0000,0000,,Understood. Analyzing the recipe.
+Dialogue: 0,0:00:53.50,0:00:56.28,Italics,Rimuru,0000,0000,0000,,Looks like we don't need \Nto worry about manners here.
+Dialogue: 0,0:00:57.27,0:00:59.35,Main,Rimuru,0000,0000,0000,,Hey, Milim! That's alcohol!
+Dialogue: 0,0:00:59.94,0:01:01.77,Main,Milim,0000,0000,0000,,What's the problem?
+Dialogue: 0,0:01:01.77,0:01:04.41,Main,Milim,0000,0000,0000,,It's my reward for pretending \Nto be manipulated!
+Dialogue: 0,0:01:04.74,0:01:08.41,Main,Daggrull,0000,0000,0000,,Couldn't you have stopped \Npretending sooner, though?
+Dialogue: 0,0:01:08.41,0:01:11.54,Main,Daggrull,0000,0000,0000,,Clayman never did open up \Nabout who was pulling the strings.
+Dialogue: 0,0:01:11.54,0:01:15.68,Main,Milim,0000,0000,0000,,Indeed! But it was a welcome chance \Nto battle against Rimuru!
+Dialogue: 0,0:01:15.68,0:01:16.30,Main,Rimuru,0000,0000,0000,,Hey!
+Dialogue: 0,0:01:16.30,0:01:18.04,Main,Rimuru,0000,0000,0000,,You can't have this yet!
+Dialogue: 0,0:01:18.04,0:01:20.28,Main,Milim,0000,0000,0000,,Meanie!
+Dialogue: 0,0:01:20.28,0:01:23.46,Main - Top,Milim,0000,0000,0000,,I'm the oldest Demon Lord, \Ndespite how I look!
+Dialogue: 0,0:01:21.88,0:01:24.11,Main,Guy,0000,0000,0000,,It really is good brandy.
+Dialogue: 0,0:01:23.46,0:01:27.03,Main - Top,Milim,0000,0000,0000,,It doesn't matter if it's alcohol \Nor anything else! It's nothing to me!
+Dialogue: 0,0:01:24.60,0:01:27.02,Main,Guy,0000,0000,0000,,Is it made with grapes from Eurazania?
+Dialogue: 0,0:01:27.02,0:01:28.66,Main,Rimuru,0000,0000,0000,,I'm impressed you could tell.
+Dialogue: 0,0:01:28.66,0:01:32.52,Main,Rimuru,0000,0000,0000,,We can finally make it consistently now, \Nthanks to the fruit we import from them.
+Dialogue: 0,0:01:32.85,0:01:35.51,Main,Veldora,0000,0000,0000,,Well, then, I'll have one more!
+Dialogue: 0,0:01:36.19,0:01:38.41,Main,Rimuru,0000,0000,0000,,You need to learn restraint!
+Dialogue: 0,0:01:38.41,0:01:40.41,Main,Deeno,0000,0000,0000,,Ugh, this is strong...
+Dialogue: 0,0:01:40.77,0:01:43.68,Main,Ramiris,0000,0000,0000,,You're pathetic! Just watch this!
+Dialogue: 0,0:01:44.92,0:01:49.92,Main,Daggrull,0000,0000,0000,,Valentine would definitely \Nlike this. What a waste.
+Dialogue: 0,0:01:47.68,0:01:49.24,Main - Top,Ramiris,0000,0000,0000,,Gimme another!
+Dialogue: 0,0:01:50.10,0:01:51.88,Italics,Rimuru,0000,0000,0000,,Valentine, huh?
+Dialogue: 0,0:01:51.88,0:01:54.56,Italics,Rimuru,0000,0000,0000,,There was a lot I wanted to ask her...
+Dialogue: 0,0:01:54.56,0:01:55.80,Italics,Rimuru,0000,0000,0000,,Oh, well.
+Dialogue: 0,0:01:55.80,0:01:56.57,Italics_Top,Raphael,0000,0000,0000,,Notice.
+Dialogue: 0,0:01:55.92,0:01:56.34,sign_5362_56_Pain_Nullificati,Text,0000,0000,0000,,{\c&HB1D6DD&\3c&H00070A&}Notice
+Dialogue: 0,0:01:56.57,0:01:58.48,Italics_Top,Raphael,0000,0000,0000,,Analysis complete.
+Dialogue: 0,0:01:58.48,0:02:01.27,Italics_Top,Raphael,0000,0000,0000,,It is now possible to recreate \Nthe full dinner course.
+Dialogue: 0,0:02:01.27,0:02:04.80,Italics,Rimuru,0000,0000,0000,,I've got some of \Nthe best recipes in the world,
+Dialogue: 0,0:02:04.80,0:02:07.09,Italics,Rimuru,0000,0000,0000,,and I made it through Walpurgis.
+Dialogue: 0,0:02:05.35,0:02:06.58,Main - Top,Treyni,0000,0000,0000,,Lady Ramiris...
+Dialogue: 0,0:02:06.58,0:02:08.69,Main - Top,Beretta,0000,0000,0000,,We must tell her about that...
+Dialogue: 0,0:02:09.93,0:02:13.04,Italics,Rimuru,0000,0000,0000,,And now, I've come back home to Tempest.
+Dialogue: 0,0:02:29.42,0:02:32.46,Show_Title,Title,0000,0000,0000,,{\fad(1500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got \N{\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
+Dialogue: 0,0:03:44.45,0:03:49.95,Ep_Title,Title,0000,0000,0000,,{\fad(1475,575)\fscy120}Episode 49: Demons and Strategies
+Dialogue: 0,0:03:46.50,0:03:48.50,Main,Gobna,0000,0000,0000,,We're open today!
+Dialogue: 0,0:03:51.20,0:03:52.99,Main,Kids,0000,0000,0000,,Wait up!
+Dialogue: 0,0:03:59.63,0:04:00.67,Main,Rimuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:03.70,0:04:05.64,Main,Rimuru,0000,0000,0000,,What's this all about?
+Dialogue: 0,0:04:06.56,0:04:09.35,Main,Rimuru,0000,0000,0000,,When did you guys practice for this?
+Dialogue: 0,0:04:09.35,0:04:11.96,Main,Rigurd,0000,0000,0000,,Great Rimuru!
+Dialogue: 0,0:04:13.19,0:04:15.44,Main,Rigurd,0000,0000,0000,,Welcome home, Great Rimuru!
+Dialogue: 0,0:04:15.79,0:04:20.46,Main,Diablo,0000,0000,0000,,My most sincere congratulations \Non your succession to Octagram.
+Dialogue: 0,0:04:20.46,0:04:22.21,Main,Rimuru,0000,0000,0000,,Oh... Thanks.
+Dialogue: 0,0:04:22.21,0:04:25.69,Main,Diablo,0000,0000,0000,,Above all, I am so glad \Nthat you have returned safely.
+Dialogue: 0,0:04:25.91,0:04:29.03,Main,Rimuru,0000,0000,0000,,Wait, Diablo, what are you doing here?
+Dialogue: 0,0:04:29.20,0:04:32.25,Main,Rigurd,0000,0000,0000,,Now, now. You must be exhausted.
+Dialogue: 0,0:04:32.25,0:04:35.54,Main,Rigurd,0000,0000,0000,,For now, just take your \Ntime recovering your energy.
+Dialogue: 0,0:04:40.93,0:04:41.97,Main,Rimuru,0000,0000,0000,,Come in.
+Dialogue: 0,0:04:41.97,0:04:43.22,Main,Haruna,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:04:49.56,0:04:52.30,Main,Rimuru,0000,0000,0000,,Oh, is this matcha pudding?
+Dialogue: 0,0:04:52.30,0:04:53.34,Main,Haruna,0000,0000,0000,,Yes.
+Dialogue: 0,0:04:53.34,0:04:55.44,Main,Haruna,0000,0000,0000,,I'm not as good as Princess Shuna yet,
+Dialogue: 0,0:04:55.44,0:04:57.44,Main,Haruna,0000,0000,0000,,but I have gotten better at cooking.
+Dialogue: 0,0:04:57.44,0:05:00.78,Main,Veldora,0000,0000,0000,,Oh? I assume you brought some for me, too?
+Dialogue: 0,0:05:00.78,0:05:03.08,Main,Haruna,0000,0000,0000,,Of course, Lord Veldora.
+Dialogue: 0,0:05:03.89,0:05:05.34,Main,Diablo,0000,0000,0000,,Lord Veldora.
+Dialogue: 0,0:05:05.73,0:05:09.04,Main,Diablo,0000,0000,0000,,This is your promised portion, the first.
+Dialogue: 0,0:05:11.07,0:05:14.80,Main,Veldora,0000,0000,0000,,Diablo, you seem to be a man \Nwith a strong sense of duty.
+Dialogue: 0,0:05:14.80,0:05:17.79,Main,Rimuru,0000,0000,0000,,Diablo, aren't you going to eat some?
+Dialogue: 0,0:05:17.79,0:05:21.13,Main,Diablo,0000,0000,0000,,This is my payment \Nto him in return for information.
+Dialogue: 0,0:05:21.13,0:05:23.16,Main,Diablo,0000,0000,0000,,You need not worry about me.
+Dialogue: 0,0:05:23.52,0:05:25.00,Main,Rimuru,0000,0000,0000,,Information?
+Dialogue: 0,0:05:26.78,0:05:29.00,Main,Veldora,0000,0000,0000,,Whistle, whistle...
+Dialogue: 0,0:05:29.00,0:05:33.76,Main,Rimuru,0000,0000,0000,,I wondered how Diablo knew \Nabout what was decided at Walpurgis.
+Dialogue: 0,0:05:33.76,0:05:35.44,Main,Rimuru,0000,0000,0000,,How many desserts did you sell it for?
+Dialogue: 0,0:05:35.74,0:05:38.50,Main,Rimuru,0000,0000,0000,,One? Two? Three?
+Dialogue: 0,0:05:38.50,0:05:39.36,Main,Rimuru,0000,0000,0000,,Yep, three.
+Dialogue: 0,0:05:39.76,0:05:43.98,Main,Rimuru,0000,0000,0000,,But, Veldora, you don't \Neven need to eat, do you?
+Dialogue: 0,0:05:43.98,0:05:46.69,Main,Veldora,0000,0000,0000,,D-Don't be ridiculous, Rimuru!
+Dialogue: 0,0:05:46.69,0:05:49.94,Main,Veldora,0000,0000,0000,,It's not a matter \Nof whether I {\i1}need{\i0} to eat or not!
+Dialogue: 0,0:05:49.94,0:05:52.28,Main,Veldora,0000,0000,0000,,I eat because I {\i1}want{\i0} to eat!
+Dialogue: 0,0:05:52.28,0:05:55.97,Main,Veldora,0000,0000,0000,,Besides, you don't need \Nto eat, either, do you?!
+Dialogue: 0,0:06:00.61,0:06:03.80,Main,Diablo,0000,0000,0000,,You did escort Great \NRimuru properly, I presume?
+Dialogue: 0,0:06:03.80,0:06:05.30,Main,Shion,0000,0000,0000,,Of course I did.
+Dialogue: 0,0:06:05.30,0:06:09.20,Main,Shion,0000,0000,0000,,I proved that he doesn't \Nneed you as long as he has me.
+Dialogue: 0,0:06:09.56,0:06:10.68,Main,Shion,0000,0000,0000,,But that aside,
+Dialogue: 0,0:06:10.68,0:06:14.34,Main,Shion,0000,0000,0000,,what became of the task \NGreat Rimuru assigned to you?
+Dialogue: 0,0:06:16.37,0:06:18.35,Main,Diablo,0000,0000,0000,,Completed to perfection.
+Dialogue: 0,0:06:18.35,0:06:21.85,Main,Rimuru,0000,0000,0000,,I don't get how you timed your \Nreturn so perfectly, though.
+Dialogue: 0,0:06:22.04,0:06:24.16,Main,Diablo,0000,0000,0000,,I was taking care of other matters,
+Dialogue: 0,0:06:24.16,0:06:27.36,Main,Diablo,0000,0000,0000,,but Lord Veldora contacted me \Nand advised me to return.
+Dialogue: 0,0:06:28.32,0:06:31.54,Main,Veldora,0000,0000,0000,,I-I just remembered \Nsomething I need to do...
+Dialogue: 0,0:06:32.85,0:06:35.68,Main,Rimuru,0000,0000,0000,,Now, just sit tight, Veldora-kun.
+Dialogue: 0,0:06:35.68,0:06:38.10,Main,Veldora,0000,0000,0000,,W-Wait... You'll understand \Nwhen I explain...
+Dialogue: 0,0:06:38.10,0:06:41.04,Main,Rimuru,0000,0000,0000,,Like hell I will! \NDon't butt into other people's work!
+Dialogue: 0,0:06:41.38,0:06:42.67,Main,Rimuru,0000,0000,0000,,No pudding for you!
+Dialogue: 0,0:06:42.90,0:06:46.17,Main,Rimuru,0000,0000,0000,,Haruna-san, don't give \NVeldora any snacks for a while.
+Dialogue: 0,0:06:46.17,0:06:49.92,Main,Veldora,0000,0000,0000,,What?! That's cruel! \NThat's too cruel, Rimuru!
+Dialogue: 0,0:06:50.17,0:06:51.93,Main,Veldora,0000,0000,0000,,I can't be bothered anymore.
+Dialogue: 0,0:06:52.25,0:06:55.93,Main,Rimuru,0000,0000,0000,,Anyway, should you be wasting time here?
+Dialogue: 0,0:06:55.93,0:06:58.05,Main,Rimuru,0000,0000,0000,,Is everything okay with Falmuth?
+Dialogue: 0,0:06:58.05,0:06:59.12,Main,Shion,0000,0000,0000,,Hmph!
+Dialogue: 0,0:06:59.12,0:07:02.10,Main,Shion,0000,0000,0000,,A tea server is better off serving tea.
+Dialogue: 0,0:07:02.32,0:07:04.98,Main,Shion,0000,0000,0000,,Allow me to take care of this matter.
+Dialogue: 0,0:07:05.20,0:07:07.64,Main,Diablo,0000,0000,0000,,There will be no need for that.
+Dialogue: 0,0:07:07.64,0:07:12.41,Main,Diablo,0000,0000,0000,,With my informant on the job, \Nall is proceeding as planned.
+Dialogue: 0,0:07:13.34,0:07:14.40,Main,Rimuru,0000,0000,0000,,It is?
+Dialogue: 0,0:07:14.40,0:07:15.42,Main,Diablo,0000,0000,0000,,Yes.
+Dialogue: 0,0:07:15.42,0:07:19.29,Main,Diablo,0000,0000,0000,,For starters, I restored all of them \Nto their original forms.
+Dialogue: 0,0:07:19.74,0:07:22.53,Main,Diablo,0000,0000,0000,,It was inconvenient \Nto leave them as lumps of flesh.
+Dialogue: 0,0:07:22.53,0:07:23.93,Main,Rimuru,0000,0000,0000,,Lumps of flesh?
+Dialogue: 0,0:07:23.93,0:07:26.54,Main,Rimuru,0000,0000,0000,,Oh, I get it.
+Dialogue: 0,0:07:26.96,0:07:28.40,Flashback,Diablo,0000,0000,0000,,My goodness.
+Dialogue: 0,0:07:28.40,0:07:31.21,Flashback,Diablo,0000,0000,0000,,Miss Shion is such a troublemaker.
+Dialogue: 0,0:07:33.96,0:07:35.50,Flashback,Diablo,0000,0000,0000,,What a hassle.
+Dialogue: 0,0:07:36.85,0:07:40.44,Flashback,Diablo,0000,0000,0000,,Healing magic is not even effective on you.
+Dialogue: 0,0:07:40.44,0:07:45.85,Flashback,Diablo,0000,0000,0000,,What sort of skill bends all \Nthe rules to this extent?
+Dialogue: 0,0:07:47.69,0:07:51.36,Flashback,Diablo,0000,0000,0000,,I'll need to take some drastic \Nmeasures. Try to endure it.
+Dialogue: 0,0:07:56.72,0:08:01.29,Flashback,Youm,0000,0000,0000,,You think the three in that carriage \Nare gonna make it to Falmuth in one piece?
+Dialogue: 0,0:08:01.29,0:08:04.00,Flashback,Grucius,0000,0000,0000,,I'm not sure you could say \Nthey're in one piece {\i1}now{\i0}.
+Dialogue: 0,0:08:06.05,0:08:07.26,Flashback,Reyhiem,0000,0000,0000,,Thank you!
+Dialogue: 0,0:08:07.26,0:08:10.05,Flashback,Reyhiem,0000,0000,0000,,Thank you, Lord Diablo!
+Dialogue: 0,0:08:10.05,0:08:11.76,Flashback,Diablo,0000,0000,0000,,Shut up, trash.
+Dialogue: 0,0:08:12.04,0:08:14.13,Flashback,Diablo,0000,0000,0000,,Now, who's next?
+Dialogue: 0,0:08:15.61,0:08:18.14,Flashback,Razen,0000,0000,0000,,Restore the king before me...
+Dialogue: 0,0:08:18.14,0:08:20.35,Flashback,Razen,0000,0000,0000,,Return him to his original form...
+Dialogue: 0,0:08:20.35,0:08:24.59,Flashback,Diablo,0000,0000,0000,,Oh, yes. I nearly forgot you \Nwere one of the prisoners.
+Dialogue: 0,0:08:24.59,0:08:27.85,Flashback,Diablo,0000,0000,0000,,Your name was Ramen... \NI mean, Razen, correct?
+Dialogue: 0,0:08:28.24,0:08:30.76,Flashback,Diablo,0000,0000,0000,,You do understand, of course,
+Dialogue: 0,0:08:30.76,0:08:35.48,Flashback,Diablo,0000,0000,0000,,that asking a favor of me comes \Nat a very high price?
+Dialogue: 0,0:08:35.48,0:08:37.87,Flashback_Italics,Razen,0000,0000,0000,,That's right... This man...
+Dialogue: 0,0:08:38.25,0:08:42.24,Flashback_Italics,Razen,0000,0000,0000,,He's Noir, one of \Nthe seven Primordial Demons.
+Dialogue: 0,0:08:42.79,0:08:44.92,Flashback_Italics,Razen,0000,0000,0000,,But what's truly terrifying is...
+Dialogue: 0,0:08:44.92,0:08:49.05,Flashback_Italics,Razen,0000,0000,0000,,that there's someone this demon serves!
+Dialogue: 0,0:08:49.77,0:08:52.04,Flashback,Rimuru,0000,0000,0000,,Shion, don't overdo it.
+Dialogue: 0,0:08:52.84,0:08:57.76,Flashback_Italics,Razen,0000,0000,0000,,A Demon Lord possessing a hidden power that, \Nwhile fleeting, surpasses imagination.
+Dialogue: 0,0:08:57.76,0:08:59.81,Flashback_Italics,Razen,0000,0000,0000,,I knew in that moment
+Dialogue: 0,0:08:59.81,0:09:04.12,Flashback_Italics,Razen,0000,0000,0000,,that the Kingdom of Falmuth \Nhad awakened a sleeping lion.
+Dialogue: 0,0:09:08.62,0:09:10.90,Flashback,Razen,0000,0000,0000,,Take me... no.
+Dialogue: 0,0:09:11.08,0:09:15.20,Flashback,Razen,0000,0000,0000,,Please accept me as your \Nlowest-ranked servant.
+Dialogue: 0,0:09:15.45,0:09:19.05,Flashback,Razen,0000,0000,0000,,I will devote every \Naspect of my life to you.
+Dialogue: 0,0:09:19.05,0:09:22.77,Flashback,Razen,0000,0000,0000,,So please, show King Edmaris mercy!
+Dialogue: 0,0:09:24.34,0:09:25.84,Flashback,Diablo,0000,0000,0000,,Very well, then.
+Dialogue: 0,0:09:26.14,0:09:30.76,Flashback,Diablo,0000,0000,0000,,However, I will not tolerate further \Ndisrespect toward Great Rimuru.
+Dialogue: 0,0:09:31.04,0:09:35.14,Flashback,Diablo,0000,0000,0000,,If I detect any malice, \Nthe king will not be the only one to die.
+Dialogue: 0,0:09:35.14,0:09:39.51,Flashback,Diablo,0000,0000,0000,,You can expect the breath of life to vanish \Nfrom the land of Falmuth itself.
+Dialogue: 0,0:09:39.51,0:09:43.76,Flashback,Razen,0000,0000,0000,,Of course. My loyalty is yours alone.
+Dialogue: 0,0:09:43.76,0:09:45.73,Flashback,Reyhiem,0000,0000,0000,,M-Me, too!
+Dialogue: 0,0:09:46.22,0:09:49.32,Flashback,Reyhiem,0000,0000,0000,,I am the Archbishop \Nof the Western Holy Church!
+Dialogue: 0,0:09:49.32,0:09:51.36,Flashback,Reyhiem,0000,0000,0000,,I can surely be of use to you!
+Dialogue: 0,0:09:53.15,0:09:56.69,Flashback_Italics,Edmaris,0000,0000,0000,,A royal mage who served \Nthe royal family for so long
+Dialogue: 0,0:09:56.69,0:10:00.37,Flashback_Italics,Edmaris,0000,0000,0000,,has at last turned his back \Non the Kingdom of Falmuth.
+Dialogue: 0,0:10:01.47,0:10:06.87,Flashback,Shion,0000,0000,0000,,You sullied Great Rimuru's \Nbeautiful hands with human blood!
+Dialogue: 0,0:10:07.67,0:10:11.33,Flashback,Rimuru,0000,0000,0000,,This is the fate you and I must bear.
+Dialogue: 0,0:10:11.96,0:10:16.84,Flashback_Italics,Edmaris,0000,0000,0000,,I'm sure Razen's decision was the right one.
+Dialogue: 0,0:10:17.98,0:10:22.09,Flashback,Edmaris,0000,0000,0000,,As the last king of Falmuth...
+Dialogue: 0,0:10:22.56,0:10:31.08,Flashback,Edmaris,0000,0000,0000,,I swear to cooperate in any \Nway you desire, Lord Diablo.
+Dialogue: 0,0:10:32.10,0:10:33.83,Flashback,Diablo,0000,0000,0000,,Worry not.
+Dialogue: 0,0:10:33.83,0:10:37.61,Flashback,Diablo,0000,0000,0000,,So long as you obey me, \NI will treat you well.
+Dialogue: 0,0:10:41.63,0:10:45.36,Flashback,Diablo,0000,0000,0000,,With my unique skill Tempter,
+Dialogue: 0,0:10:43.74,0:10:45.37,sign_5362_56_Pain_Nullificati,Text,0000,0000,0000,,{\c&HA8B2C9&\3c&H000000&\bord.5\b0\fs18\an4\pos(285,76)\frz270\be1}TEMPTER
+Dialogue: 0,0:10:45.36,0:10:48.37,Flashback,Diablo,0000,0000,0000,,preventing betrayal is a simple matter.
+Dialogue: 0,0:10:50.09,0:10:52.46,Flashback,Youm,0000,0000,0000,,Hey, Diablo!
+Dialogue: 0,0:10:52.46,0:10:54.67,Flashback,Youm,0000,0000,0000,,The prisoners are alive, right?
+Dialogue: 0,0:10:54.67,0:10:56.96,Flashback,Diablo,0000,0000,0000,,Not to worry, Sir Youm.
+Dialogue: 0,0:10:57.27,0:10:59.48,Flashback,Diablo,0000,0000,0000,,We will soon reach the capital of Falmuth.
+Dialogue: 0,0:10:59.48,0:11:01.13,Flashback,Diablo,0000,0000,0000,,Taking over a country is trivial.
+Dialogue: 0,0:11:01.13,0:11:03.43,Flashback,Diablo,0000,0000,0000,,Let us get it over with quickly.
+Dialogue: 0,0:11:03.43,0:11:04.68,Flashback,Youm,0000,0000,0000,,S-Sure.
+Dialogue: 0,0:11:13.44,0:11:15.60,Flashback,Minister1,0000,0000,0000,,No matter what magic we use,
+Dialogue: 0,0:11:15.60,0:11:17.98,Flashback,Minister1,0000,0000,0000,,he won't return to his original form...
+Dialogue: 0,0:11:17.98,0:11:21.38,Flashback,Minister2,0000,0000,0000,,Shogo, what is the meaning of this?
+Dialogue: 0,0:11:21.38,0:11:25.37,Flashback,Minister3,0000,0000,0000,,Where are the other two? \NWhat happened to the royal army?
+Dialogue: 0,0:11:25.37,0:11:28.20,Flashback,Razen,0000,0000,0000,,Calm down. I'm Razen.
+Dialogue: 0,0:11:28.20,0:11:32.62,Flashback,Razen,0000,0000,0000,,To protect the king, I cooperated \Nwith the champion to escape.
+Dialogue: 0,0:11:32.62,0:11:37.00,Flashback,Minister1,0000,0000,0000,,What? You're saying that you aren't Shogo?
+Dialogue: 0,0:11:37.00,0:11:40.00,Flashback,Minister4,0000,0000,0000,,And you say the Falmuth army was defeated?
+Dialogue: 0,0:11:40.00,0:11:42.26,Flashback,Minister2,0000,0000,0000,,Don't tell me you failed \Nto subjugate the monsters,
+Dialogue: 0,0:11:42.26,0:11:45.04,Flashback,Minister2,0000,0000,0000,,and you had the nerve \Nto run back home in disgrace?!
+Dialogue: 0,0:11:45.04,0:11:45.68,Flashback,Ministers,0000,0000,0000,,What?!
+Dialogue: 0,0:11:45.68,0:11:46.93,Flashback,Ministers,0000,0000,0000,,Surely not!
+Dialogue: 0,0:11:46.93,0:11:47.93,Flashback,Ministers,0000,0000,0000,,What is the meaning of this?!
+Dialogue: 0,0:11:47.93,0:11:50.36,Flashback,Muller,0000,0000,0000,,Calm down, gentlemen.
+Dialogue: 0,0:11:50.36,0:11:53.75,Flashback,Muller,0000,0000,0000,,Let us hear what Sir Razen has to say first.
+Dialogue: 0,0:11:57.64,0:12:00.72,Flashback,Minister2,0000,0000,0000,,All of them went missing? Is this true?
+Dialogue: 0,0:12:00.72,0:12:01.83,Flashback,Razen,0000,0000,0000,,It is.
+Dialogue: 0,0:12:02.28,0:12:04.91,Flashback,Razen,0000,0000,0000,,Our army's battle with the monsters
+Dialogue: 0,0:12:04.91,0:12:07.91,Flashback,Razen,0000,0000,0000,,awakened a dragon \Nthat was sleeping in this land.
+Dialogue: 0,0:12:08.20,0:12:12.91,Flashback,Minister3,0000,0000,0000,,But the Western Holy Church said \Nthe dragon was destroyed!
+Dialogue: 0,0:12:12.91,0:12:15.35,Flashback,Razen,0000,0000,0000,,It was indeed destroyed,
+Dialogue: 0,0:12:15.35,0:12:17.97,Flashback,Razen,0000,0000,0000,,but a dragon factor does not die.
+Dialogue: 0,0:12:17.97,0:12:20.92,Flashback,Razen,0000,0000,0000,,The dragon will simply be \Nreborn elsewhere in the world.
+Dialogue: 0,0:12:21.57,0:12:24.60,Flashback,Razen,0000,0000,0000,,We simply didn't expect it \Nto return so soon,
+Dialogue: 0,0:12:24.60,0:12:28.18,Flashback,Razen,0000,0000,0000,,or in a place so close to us.
+Dialogue: 0,0:12:28.18,0:12:30.21,Flashback,Razen,0000,0000,0000,,With the return of Veldora,
+Dialogue: 0,0:12:30.21,0:12:33.44,Flashback,Razen,0000,0000,0000,,all the knights and monsters \Nin that area disappeared.
+Dialogue: 0,0:12:33.84,0:12:35.81,Flashback,Razen,0000,0000,0000,,We were the only ones left.
+Dialogue: 0,0:12:35.81,0:12:36.71,Flashback,Minister2,0000,0000,0000,,Impossible!
+Dialogue: 0,0:12:36.71,0:12:37.72,Flashback,Minister4,0000,0000,0000,,It can't be...
+Dialogue: 0,0:12:40.86,0:12:42.66,Flashback,Youm,0000,0000,0000,,Sorry I'm late.
+Dialogue: 0,0:12:45.92,0:12:49.36,Flashback,Youm,0000,0000,0000,,I managed to convince you-know-who.
+Dialogue: 0,0:12:52.20,0:12:53.77,Flashback,Carlos,0000,0000,0000,,Who do you think you are?!
+Dialogue: 0,0:12:53.77,0:12:55.67,Flashback,Carlos,0000,0000,0000,,How dare a bunch \Nof commoners barge in here?!
+Dialogue: 0,0:12:55.67,0:12:57.83,Flashback,Razen,0000,0000,0000,,Please hold, Lord Carlos.
+Dialogue: 0,0:12:57.83,0:13:00.84,Flashback,Razen,0000,0000,0000,,They are the ones who saved us.
+Dialogue: 0,0:13:00.84,0:13:03.88,Flashback,Minister3,0000,0000,0000,,They saved you, you say?
+Dialogue: 0,0:13:03.88,0:13:06.08,Flashback,Minister1,0000,0000,0000,,What do you mean by that?
+Dialogue: 0,0:13:06.08,0:13:09.09,Flashback,Reyhiem,0000,0000,0000,,Allow me to answer that.
+Dialogue: 0,0:13:09.34,0:13:10.93,Flashback,Carlos,0000,0000,0000,,Archbishop Reyhiem!
+Dialogue: 0,0:13:14.05,0:13:16.73,Flashback,Reyhiem,0000,0000,0000,,When the two armies \Nclashed on the battlefield,
+Dialogue: 0,0:13:16.73,0:13:19.44,Flashback,Reyhiem,0000,0000,0000,,the battle that broke out was intense.
+Dialogue: 0,0:13:19.60,0:13:22.48,Flashback,Reyhiem,0000,0000,0000,,We had the advantage in numbers,
+Dialogue: 0,0:13:22.48,0:13:25.00,Flashback,Reyhiem,0000,0000,0000,,but it was no match \Nfor the monsters' knowledge of the land,
+Dialogue: 0,0:13:25.00,0:13:27.20,Flashback,Reyhiem,0000,0000,0000,,and many of our men were lost.
+Dialogue: 0,0:13:28.36,0:13:32.73,Flashback,Reyhiem,0000,0000,0000,,The chaos that ensued must have been \Nthe key to its resurrection.
+Dialogue: 0,0:13:32.73,0:13:35.25,Flashback,Reyhiem,0000,0000,0000,,With the sudden appearance of Veldora,
+Dialogue: 0,0:13:35.25,0:13:36.96,Flashback,Reyhiem,0000,0000,0000,,everyone there, both friend and foe,
+Dialogue: 0,0:13:37.38,0:13:41.96,Flashback,Reyhiem,0000,0000,0000,,was resolved to die \Nin the presence of the Storm Dragon.
+Dialogue: 0,0:13:41.96,0:13:43.55,Flashback,Razen,0000,0000,0000,,But just then,
+Dialogue: 0,0:13:43.55,0:13:46.00,Flashback,Razen,0000,0000,0000,,someone stood between us and the dragon!
+Dialogue: 0,0:13:47.41,0:13:51.96,Flashback,Reyhiem,0000,0000,0000,,That someone was \Nthe monsters' leader, Great Rimuru.
+Dialogue: 0,0:13:51.96,0:13:55.52,Flashback,Razen,0000,0000,0000,,Both Archbishop Reyhiem \Nand I were prepared to die.
+Dialogue: 0,0:13:55.52,0:14:00.52,Flashback,Razen,0000,0000,0000,,But Great Rimuru convinced \NVeldora to let us live.
+Dialogue: 0,0:14:02.27,0:14:04.11,Flashback,Minister1,0000,0000,0000,,He was able to speak with him?!
+Dialogue: 0,0:14:04.11,0:14:07.81,Flashback,Minister3,0000,0000,0000,,But just being in contact \Nwith the Evil Dragon's dense magicules
+Dialogue: 0,0:14:07.81,0:14:10.39,Flashback,Minister3,0000,0000,0000,,means instant death for most living things!
+Dialogue: 0,0:14:10.39,0:14:12.24,Flashback,Minister4,0000,0000,0000,,So how...
+Dialogue: 0,0:14:12.64,0:14:14.97,Flashback,Reyhiem,0000,0000,0000,,Surely all of you are aware
+Dialogue: 0,0:14:14.97,0:14:20.00,Flashback,Reyhiem,0000,0000,0000,,that the monsters' leader is also \Nthe ruler of the Great Forest of Jura.
+Dialogue: 0,0:14:20.31,0:14:23.37,Flashback,Minister2,0000,0000,0000,,He wasn't just calling \Nhimself that on his own?
+Dialogue: 0,0:14:24.84,0:14:27.14,Flashback,Razen,0000,0000,0000,,Most certainly not!
+Dialogue: 0,0:14:27.14,0:14:29.41,Flashback,Razen,0000,0000,0000,,I saw the city of monsters myself,
+Dialogue: 0,0:14:29.41,0:14:32.76,Flashback,Razen,0000,0000,0000,,and it was truly worthy of being called \Nthe capital of a nation.
+Dialogue: 0,0:14:33.03,0:14:38.60,Flashback,Razen,0000,0000,0000,,Even the Dryads, the guardians \Nof the Great Forest of Jura, serve him!
+Dialogue: 0,0:14:38.95,0:14:44.11,Flashback,Razen,0000,0000,0000,,It was through the Dryads that \NGreat Rimuru negotiated with Veldora.
+Dialogue: 0,0:14:44.37,0:14:45.92,Flashback,Minister1,0000,0000,0000,,Dryads?
+Dialogue: 0,0:14:45.92,0:14:49.44,Flashback,Minister1,0000,0000,0000,,They are powerful monsters that \Nprotect the land where Veldora sleeps.
+Dialogue: 0,0:14:49.44,0:14:51.86,Flashback,Minister2,0000,0000,0000,,He even commands beings as powerful as them?
+Dialogue: 0,0:14:52.21,0:14:55.36,Flashback,Minister1,0000,0000,0000,,If this Rimuru can negotiate \Nwith the Evil Dragon,
+Dialogue: 0,0:14:55.36,0:15:00.13,Flashback,Minister1,0000,0000,0000,,we definitely do not want to \Nmake an enemy of him.
+Dialogue: 0,0:15:01.16,0:15:05.12,Flashback,Youm,0000,0000,0000,,Whoa, guys. You don't \Nhave to worry about that.
+Dialogue: 0,0:15:05.43,0:15:10.79,Flashback,Youm,0000,0000,0000,,I worked with Rimuru \Nwhen I defeated the Orc Lord.
+Dialogue: 0,0:15:11.25,0:15:13.32,Flashback,Youm,0000,0000,0000,,He's friendlier than you'd think,
+Dialogue: 0,0:15:13.32,0:15:15.84,Flashback,Youm,0000,0000,0000,,and he wants to live in harmony with humans.
+Dialogue: 0,0:15:16.11,0:15:21.50,Flashback,Carlos,0000,0000,0000,,Oh, then you can serve as the mediator \Nwho conveys our demands to him.
+Dialogue: 0,0:15:21.50,0:15:24.34,Flashback,Carlos,0000,0000,0000,,I will let you know what they are later.
+Dialogue: 0,0:15:24.34,0:15:25.86,Flashback,Carlos,0000,0000,0000,,Wait in another room for now.
+Dialogue: 0,0:15:26.50,0:15:28.48,Flashback,Youm,0000,0000,0000,,Hang on just a minute.
+Dialogue: 0,0:15:28.48,0:15:32.52,Flashback,Youm,0000,0000,0000,,He's friendly under normal \Ncircumstances, but not now.
+Dialogue: 0,0:15:32.52,0:15:35.36,Flashback,Youm,0000,0000,0000,,And I'm pretty sure you know why.
+Dialogue: 0,0:15:35.57,0:15:36.87,Flashback,Carlos,0000,0000,0000,,Excuse me?!
+Dialogue: 0,0:15:36.87,0:15:41.14,Flashback,Youm,0000,0000,0000,,You're the ones who declared war \Non Rimuru's nation, aren't you?
+Dialogue: 0,0:15:41.14,0:15:42.62,Flashback,Youm,0000,0000,0000,,That was a bad idea.
+Dialogue: 0,0:15:43.12,0:15:46.37,Flashback,Youm,0000,0000,0000,,Some of Rimuru's friends \Ndied because of that.
+Dialogue: 0,0:15:46.37,0:15:48.68,Flashback,Youm,0000,0000,0000,,He's pissed as hell right now.
+Dialogue: 0,0:15:49.30,0:15:51.64,Flashback,Carlos,0000,0000,0000,,Watch your tongue, commoner!
+Dialogue: 0,0:15:51.64,0:15:54.64,Flashback,Carlos,0000,0000,0000,,If you have clout with this Rimuru, \Nthat suits our purposes!
+Dialogue: 0,0:15:54.64,0:15:57.08,Flashback,Carlos,0000,0000,0000,,It's your duty as champion \Nto mediate for us!
+Dialogue: 0,0:15:57.08,0:15:58.27,Flashback,Carlos,0000,0000,0000,,So do something!
+Dialogue: 0,0:15:59.02,0:16:00.89,Flashback,Razen,0000,0000,0000,,Lord Carlos, stand down!
+Dialogue: 0,0:16:00.89,0:16:04.40,Flashback,Youm,0000,0000,0000,,Okay, first of all, listen to me.
+Dialogue: 0,0:16:04.40,0:16:07.60,Flashback,Youm,0000,0000,0000,,You sent Otherworlders \Nto wreak havoc in his nation
+Dialogue: 0,0:16:07.60,0:16:10.52,Flashback,Youm,0000,0000,0000,,without sending messengers \Nor declaring war first, right?
+Dialogue: 0,0:16:10.95,0:16:13.52,Flashback,Youm,0000,0000,0000,,I went out there to try to make peace,
+Dialogue: 0,0:16:13.52,0:16:16.32,Flashback,Youm,0000,0000,0000,,but when I heard about that, I was shocked.
+Dialogue: 0,0:16:16.73,0:16:20.63,Flashback,Youm,0000,0000,0000,,Still, I was born here \Nin the Kingdom of Falmuth.
+Dialogue: 0,0:16:20.63,0:16:23.28,Flashback,Youm,0000,0000,0000,,I didn't want to see my \Nhomeland get destroyed,
+Dialogue: 0,0:16:23.28,0:16:26.33,Flashback,Youm,0000,0000,0000,,so I pleaded with him \Nto make some sort of deal.
+Dialogue: 0,0:16:26.59,0:16:30.67,Flashback,Carlos,0000,0000,0000,,A commoner has no right \Nto speak of our kingdom's cause!
+Dialogue: 0,0:16:30.67,0:16:32.40,Flashback,Carlos,0000,0000,0000,,Listen here! I refuse to—
+Dialogue: 0,0:16:32.40,0:16:33.80,Flashback,Razen,0000,0000,0000,,I told you to stand down!
+Dialogue: 0,0:16:33.80,0:16:36.04,Flashback,Razen,0000,0000,0000,,You absolute moron!
+Dialogue: 0,0:16:37.55,0:16:40.43,Flashback,Razen,0000,0000,0000,,You have no clue what went \Ndown, so just butt out!
+Dialogue: 0,0:16:45.48,0:16:49.61,Flashback,Razen,0000,0000,0000,,Listen to me, everyone. \NWhat Sir Youm says is true.
+Dialogue: 0,0:16:50.00,0:16:52.01,Flashback,Razen,0000,0000,0000,,We were defeated.
+Dialogue: 0,0:16:52.01,0:16:54.61,Flashback,Razen,0000,0000,0000,,The only survivors were \NArchbishop Reyhiem, myself,
+Dialogue: 0,0:16:54.61,0:16:57.32,Flashback,Razen,0000,0000,0000,,and King Edmaris, \Nwho was transformed into this
+Dialogue: 0,0:16:57.32,0:17:01.12,Flashback,Razen,0000,0000,0000,,after coming in contact \Nwith the Storm Dragon's magicules.
+Dialogue: 0,0:17:01.29,0:17:02.96,Flashback,Razen,0000,0000,0000,,We were imprisoned,
+Dialogue: 0,0:17:02.96,0:17:06.96,Flashback,Razen,0000,0000,0000,,and it was Sir Youm who \Nrecommended we be set free.
+Dialogue: 0,0:17:07.28,0:17:11.56,Flashback,Minister3,0000,0000,0000,,The great Kingdom of Falmuth, \Noverpowered by a nation of monsters?
+Dialogue: 0,0:17:11.96,0:17:14.10,Flashback,Minister4,0000,0000,0000,,Yet we have no choice.
+Dialogue: 0,0:17:14.10,0:17:17.86,Flashback,Minister4,0000,0000,0000,,Do you intend to make \Nan enemy of the Storm Dragon?
+Dialogue: 0,0:17:17.86,0:17:19.09,Flashback,Minister3,0000,0000,0000,,Well, I...
+Dialogue: 0,0:17:19.43,0:17:24.00,Flashback,Muller,0000,0000,0000,,Let us accept his offer. Right, gentlemen?
+Dialogue: 0,0:17:28.56,0:17:30.74,Flashback,Diablo,0000,0000,0000,,A wise decision.
+Dialogue: 0,0:17:30.74,0:17:35.78,Flashback,Diablo,0000,0000,0000,,Now, as promised, I will \Nset this nation's king free.
+Dialogue: 0,0:17:35.78,0:17:36.63,Flashback,Guard1,0000,0000,0000,,Who are you?!
+Dialogue: 0,0:17:36.63,0:17:38.11,Flashback,Guard2,0000,0000,0000,,When did you—
+Dialogue: 0,0:17:38.85,0:17:42.08,Flashback,Diablo,0000,0000,0000,,I do apologize, but you were wide open.
+Dialogue: 0,0:17:43.04,0:17:45.20,Flashback,Diablo,0000,0000,0000,,My name is Diablo.
+Dialogue: 0,0:17:45.20,0:17:50.63,Flashback,Diablo,0000,0000,0000,,I am my king Great Rimuru's loyal butler.
+Dialogue: 0,0:17:53.37,0:17:54.38,Flashback,Minister3,0000,0000,0000,,Your Majesty!
+Dialogue: 0,0:17:54.38,0:17:55.88,Flashback,Minister2,0000,0000,0000,,Wh-What is that medicine?
+Dialogue: 0,0:17:56.99,0:18:00.32,Flashback,Diablo,0000,0000,0000,,A full potion, a local \Nspecialty of our nation.
+Dialogue: 0,0:18:00.32,0:18:02.80,Flashback,Diablo,0000,0000,0000,,The best healing medicine there is.
+Dialogue: 0,0:18:04.27,0:18:06.50,Flashback,Diablo,0000,0000,0000,,How are you feeling?
+Dialogue: 0,0:18:08.81,0:18:11.56,Flashback,Edmaris,0000,0000,0000,,You've saved me. Thank you.
+Dialogue: 0,0:18:11.76,0:18:13.96,Flashback,Diablo,0000,0000,0000,,Now, King of Falmuth,
+Dialogue: 0,0:18:13.96,0:18:18.07,Flashback,Diablo,0000,0000,0000,,I have a message for you \Nfrom my king, Great Rimuru.
+Dialogue: 0,0:18:18.83,0:18:22.57,Flashback,Edmaris,0000,0000,0000,,Speak, messenger \Nfrom the nation of monsters.
+Dialogue: 0,0:18:23.07,0:18:25.54,Flashback,Diablo,0000,0000,0000,,Very well. I shall.
+Dialogue: 0,0:18:25.83,0:18:27.56,Flashback,Diablo,0000,0000,0000,,"One week from now,
+Dialogue: 0,0:18:27.56,0:18:31.55,Flashback,Diablo,0000,0000,0000,,representatives from both our nations \Nwill meet in this land to discuss peace.
+Dialogue: 0,0:18:31.84,0:18:34.54,Flashback,Diablo,0000,0000,0000,,I will give you options."
+Dialogue: 0,0:18:34.54,0:18:36.30,Flashback,Minister1,0000,0000,0000,,Options?
+Dialogue: 0,0:18:36.30,0:18:40.95,Flashback,Diablo,0000,0000,0000,,"Option one: your king abdicates the throne \Nand pays reparations to us.
+Dialogue: 0,0:18:40.95,0:18:45.30,Flashback,Diablo,0000,0000,0000,,Option two: you surrender to our nation \Nand become a vassal state.
+Dialogue: 0,0:18:45.63,0:18:48.64,Flashback,Diablo,0000,0000,0000,,Option three: the war continues."
+Dialogue: 0,0:18:49.54,0:18:51.06,Flashback,Minister2,0000,0000,0000,,He's mad...
+Dialogue: 0,0:18:51.06,0:18:52.98,Flashback,Diablo,0000,0000,0000,,"These are your options.
+Dialogue: 0,0:18:52.98,0:18:57.12,Flashback,Diablo,0000,0000,0000,,Please have your answer \Nready within one week."
+Dialogue: 0,0:18:58.07,0:19:00.78,Flashback,Minister1,0000,0000,0000,,Wait a moment! That's not enough time!
+Dialogue: 0,0:19:00.78,0:19:02.15,Flashback,Diablo,0000,0000,0000,,Quiet.
+Dialogue: 0,0:19:02.15,0:19:04.53,Flashback,Diablo,0000,0000,0000,,I have a very short temper.
+Dialogue: 0,0:19:04.53,0:19:07.63,Flashback,Minister2,0000,0000,0000,,But we must summon nobles \Nfrom all regions...
+Dialogue: 0,0:19:08.59,0:19:10.54,Flashback,Diablo,0000,0000,0000,,I told you to be quiet.
+Dialogue: 0,0:19:11.92,0:19:15.83,Flashback,Diablo,0000,0000,0000,,What you want means nothing to Great Rimuru.
+Dialogue: 0,0:19:15.83,0:19:17.04,Flashback,Diablo,0000,0000,0000,,Understand?
+Dialogue: 0,0:19:17.04,0:19:20.56,Flashback,Diablo,0000,0000,0000,,So don't even think \Nabout pulling any petty tricks.
+Dialogue: 0,0:19:20.90,0:19:23.88,Flashback,Diablo,0000,0000,0000,,You will not be permitted \Nto delay your answer.
+Dialogue: 0,0:19:24.67,0:19:26.95,Flashback,Diablo,0000,0000,0000,,If you give no answer in one week,
+Dialogue: 0,0:19:26.95,0:19:29.64,Flashback,Diablo,0000,0000,0000,,we will assume you intend \Nto continue the war.
+Dialogue: 0,0:19:29.64,0:19:31.02,Flashback,Diablo,0000,0000,0000,,Is that clear?
+Dialogue: 0,0:19:31.29,0:19:35.52,Flashback,Diablo,0000,0000,0000,,Now then, think very carefully \Nabout your answer.
+Dialogue: 0,0:19:40.45,0:19:43.58,Main,Diablo,0000,0000,0000,,And that is what I did \Nto throw them off-balance.
+Dialogue: 0,0:19:43.58,0:19:45.37,Main,Rimuru,0000,0000,0000,,You showed them {\i1}that{\i0}?
+Dialogue: 0,0:19:45.37,0:19:46.08,Main,Diablo,0000,0000,0000,,Yes.
+Dialogue: 0,0:19:46.26,0:19:49.83,Main,Diablo,0000,0000,0000,,I determined that it was the best way \Nto strike fear into them.
+Dialogue: 0,0:19:50.64,0:19:53.08,Main,Rimuru,0000,0000,0000,,He wasn't complimenting you, Shion.
+Dialogue: 0,0:19:53.42,0:19:56.09,Main,Diablo,0000,0000,0000,,Now, as for the peace terms...
+Dialogue: 0,0:19:56.09,0:20:00.13,Main,Diablo,0000,0000,0000,,I demanded ten thousand stellar \Ngold coins as reparations.
+Dialogue: 0,0:20:01.13,0:20:02.85,Main - Top,Veldora,0000,0000,0000,,It's no use...
+Dialogue: 0,0:20:01.13,0:20:02.85,Main,Rimuru,0000,0000,0000,,Ten thousand stellar gold coins?!
+Dialogue: 0,0:20:02.85,0:20:04.88,Main - Top,Veldora,0000,0000,0000,,I have no hopes or dreams left...
+Dialogue: 0,0:20:02.85,0:20:04.88,Main,Rimuru,0000,0000,0000,,That's, uh...
+Dialogue: 0,0:20:04.93,0:20:09.14,Signs_Basic,Text,0000,0000,0000,,{\fad(625,0)\pos(167,288)\fnTimes New Roman\fs16\c&H808992&\shad0\bord1\b1}100 million × 10 rows × 100 layers
+Dialogue: 0,0:20:05.16,0:20:07.03,Italics_Top,Raphael,0000,0000,0000,,Expressed in terms of Japanese yen,
+Dialogue: 0,0:20:07.03,0:20:09.15,Italics_Top,Raphael,0000,0000,0000,,the approximate value is one trillion.
+Dialogue: 0,0:20:09.15,0:20:10.12,Main,Rimuru,0000,0000,0000,,Huh?!
+Dialogue: 0,0:20:10.12,0:20:12.56,Main,Rimuru,0000,0000,0000,,Don't you think that was a bit unreasonable?
+Dialogue: 0,0:20:12.81,0:20:14.54,Main,Diablo,0000,0000,0000,,Not a problem.
+Dialogue: 0,0:20:14.54,0:20:16.79,Main,Diablo,0000,0000,0000,,I gave them three options,
+Dialogue: 0,0:20:16.79,0:20:18.90,Main,Diablo,0000,0000,0000,,but there is only one correct answer.
+Dialogue: 0,0:20:18.90,0:20:31.91,Signs_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\b1\fs14\c&H214E64&\3c&H73B2C7&\shad0\pos(124,180)\t(7826,8283,1 \3c&H263840&\c&H17252A&)}Surrender to Tempest \Nand become a vassal state
+Dialogue: 0,0:20:18.90,0:20:31.91,Signs_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\b1\fs14\c&H214E64&\3c&H73B2C7&\shad0\pos(320,180)\t(10495,10660,1 \3c&H70E9F0&\c&H2B7084&)}King abdicates and\Npays reparations
+Dialogue: 0,0:20:18.90,0:20:31.91,Signs_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\b1\fs14\c&H214E64&\3c&H73B2C7&\shad0\pos(517,180)\t(3488,394,61 \3c&H263840&\c&H17252A&)}War continues
+Dialogue: 0,0:20:19.23,0:20:23.72,Main,Diablo,0000,0000,0000,,The continuation of the war is impossible, \Nwith their army destroyed.
+Dialogue: 0,0:20:23.72,0:20:28.32,Main,Diablo,0000,0000,0000,,And it's obvious that their nobles \Nwill oppose becoming a vassal state.
+Dialogue: 0,0:20:28.32,0:20:31.91,Main,Diablo,0000,0000,0000,,Which means they'll choose \Noption one—reparations—
+Dialogue: 0,0:20:31.91,0:20:35.41,Main,Diablo,0000,0000,0000,,and they will make every \Neffort to negotiate.
+Dialogue: 0,0:20:35.63,0:20:39.92,Main,Rimuru,0000,0000,0000,,Like, to lower the amount or let them \Npay in installments for ten years?
+Dialogue: 0,0:20:40.15,0:20:42.08,Main,Diablo,0000,0000,0000,,We will not agree to lower the amount.
+Dialogue: 0,0:20:42.08,0:20:45.29,Main,Diablo,0000,0000,0000,,The Kingdom of Falmuth will have no choice \Nbut to accept our terms.
+Dialogue: 0,0:20:45.29,0:20:51.29,Main,Diablo,0000,0000,0000,,They will most likely go about it by forcing \Nall responsibility upon a third party.
+Dialogue: 0,0:20:51.29,0:20:53.31,Main,Rimuru,0000,0000,0000,,And what happens then?
+Dialogue: 0,0:20:53.31,0:20:54.96,Main,Diablo,0000,0000,0000,,Exactly what I've planned.
+Dialogue: 0,0:20:54.96,0:20:58.94,Main,Diablo,0000,0000,0000,,We should be able to collect ten thousand \Nstellar gold coins, at least.
+Dialogue: 0,0:20:58.94,0:21:00.41,Main,Rimuru,0000,0000,0000,,How do you know?
+Dialogue: 0,0:21:00.41,0:21:01.90,Main,Diablo,0000,0000,0000,,Simple.
+Dialogue: 0,0:21:02.27,0:21:05.83,Main,Diablo,0000,0000,0000,,Stellar gold coins are so valuable, \Nthey're difficult to use.
+Dialogue: 0,0:21:05.83,0:21:08.40,Main,Diablo,0000,0000,0000,,It's unlikely anyone would \Naccept them as payment.
+Dialogue: 0,0:21:08.40,0:21:09.68,Main,Rimuru,0000,0000,0000,,I get it.
+Dialogue: 0,0:21:09.68,0:21:12.74,Main,Rimuru,0000,0000,0000,,We'd have no way to use them, \Nso we'd have to save them up.
+Dialogue: 0,0:21:12.74,0:21:15.49,Main,Rimuru,0000,0000,0000,,And what else are you plotting?
+Dialogue: 0,0:21:17.23,0:21:23.08,Main,Diablo,0000,0000,0000,,Choosing the first option means they \Npay reparations and their king abdicates.
+Dialogue: 0,0:21:23.08,0:21:26.27,Main,Diablo,0000,0000,0000,,After abdicating, Edmaris will lose \Nthe basis of his influence,
+Dialogue: 0,0:21:26.51,0:21:30.81,Main,Diablo,0000,0000,0000,,and he will be coerced \Ninto assuming responsibility.
+Dialogue: 0,0:21:30.81,0:21:36.02,Main,Rimuru,0000,0000,0000,,So he's the third party that \Nthe nobles will force the responsibility on.
+Dialogue: 0,0:21:36.02,0:21:38.14,Main,Diablo,0000,0000,0000,,Now that their royal knights are gone,
+Dialogue: 0,0:21:38.68,0:21:43.67,Main,Diablo,0000,0000,0000,,opposing the nobles would \Nmean death for King Edmaris.
+Dialogue: 0,0:21:43.67,0:21:45.95,Main,Diablo,0000,0000,0000,,He'll have no choice but to do as they say.
+Dialogue: 0,0:21:46.23,0:21:50.60,Main,Diablo,0000,0000,0000,,But that would only be on the surface. \NBehind the scenes...
+Dialogue: 0,0:21:50.60,0:21:54.34,Main,Rimuru,0000,0000,0000,,With no military, the king's faction \Nlose to the nobles' faction.
+Dialogue: 0,0:21:54.34,0:21:55.96,Main,Rimuru,0000,0000,0000,,And to avoid that...
+Dialogue: 0,0:21:56.20,0:21:57.03,Italics_Top,Raphael,0000,0000,0000,,Answer.
+Dialogue: 0,0:21:57.03,0:21:59.72,Italics_Top,Raphael,0000,0000,0000,,The optimal method is \Nto absorb Youm's faction
+Dialogue: 0,0:21:59.72,0:22:02.40,Italics_Top,Raphael,0000,0000,0000,,and maintain a cooperative partnership.
+Dialogue: 0,0:22:02.40,0:22:03.71,Italics_Top,Raphael,0000,0000,0000,,By doing so...
+Dialogue: 0,0:22:03.71,0:22:05.91,Main,Rimuru,0000,0000,0000,,King Edmaris would have to \Nmake an ally of Youm...
+Dialogue: 0,0:22:05.91,0:22:09.34,Main,Rimuru,0000,0000,0000,,or in other words, allies of us all.
+Dialogue: 0,0:22:09.68,0:22:12.19,Main,Diablo,0000,0000,0000,,Precisely. Most impressive.
+Dialogue: 0,0:22:12.19,0:22:15.68,Main,Rimuru,0000,0000,0000,,So we'd just need to lend \NYoum some of our forces, right?
+Dialogue: 0,0:22:15.91,0:22:16.80,Main,Diablo,0000,0000,0000,,Yes.
+Dialogue: 0,0:22:16.80,0:22:20.20,Main,Diablo,0000,0000,0000,,I expect Razen to contact me soon.
+Dialogue: 0,0:22:20.41,0:22:22.44,Main,Rimuru,0000,0000,0000,,Would that be enough for us to win?
+Dialogue: 0,0:22:22.44,0:22:25.16,Main - Top,Veldora,0000,0000,0000,,What kind of face am I even supposed
+Dialogue: 0,0:22:22.76,0:22:25.16,Main,Rimuru,0000,0000,0000,,Their next king won't form an alliance
+Dialogue: 0,0:22:25.16,0:22:26.46,Main - Top,Veldora,0000,0000,0000,,to make right now?
+Dialogue: 0,0:22:25.16,0:22:27.44,Main,Rimuru,0000,0000,0000,,with the surrounding nations?
+Dialogue: 0,0:22:27.44,0:22:31.45,Main,Diablo,0000,0000,0000,,Sir Fuze and King Gazel, their neighbors, \Nare using their influence
+Dialogue: 0,0:22:31.45,0:22:33.44,Main,Diablo,0000,0000,0000,,to put pressure on their other neighbors.
+Dialogue: 0,0:22:33.44,0:22:37.24,Main,Diablo,0000,0000,0000,,So the chances of that are very low,
+Dialogue: 0,0:22:38.21,0:22:42.18,Main,Diablo,0000,0000,0000,,but if it does happen, \NI will handle it personally.
+Dialogue: 0,0:22:42.18,0:22:43.72,Main,Diablo,0000,0000,0000,,You need not worry.
+Dialogue: 0,0:22:43.72,0:22:45.67,Main,Rimuru,0000,0000,0000,,Okay, I'll leave it to you.
+Dialogue: 0,0:22:45.67,0:22:47.72,Main,Rimuru,0000,0000,0000,,Contact me if anything comes up.
+Dialogue: 0,0:22:47.72,0:22:51.72,Main,Diablo,0000,0000,0000,,Of course. Please leave \Neverything to me, my king.
+Dialogue: 0,0:24:25.30,0:24:28.32,Italics_Top,Raphael,0000,0000,0000,,Next time, "The Saint's Intentions."
+Dialogue: 0,0:24:25.98,0:24:29.94,Next_Ep_Title,Title,0000,0000,0000,,{\fad(1050,0)\c&H102170&}The Saint{\bord0\c&HC3DCE4&}'s {\u1}Intentions
+
+ 
